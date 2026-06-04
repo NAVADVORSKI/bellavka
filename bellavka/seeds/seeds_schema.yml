@@ -1,0 +1,17 @@
+version: 2
+
+seeds:
+  - name: clients
+    config:
+      column_types:
+        client_id: int
+        registration_date: date
+        first_name: varchar(255)
+        last_name: varchar(255)
+        email: varchar(255)
+        phone: varchar(50)
+        city: varchar(100)
+        country: varchar(100)
+        age: int
+        gender: varchar(5)
+        marketing_consent: boolean 
